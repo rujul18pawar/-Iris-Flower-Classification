@@ -1,58 +1,63 @@
-<div align="center">
+# Iris Flower Classification 🌸
 
-# 🌸 Iris Flower Classification
+## Project Overview
+This project focuses on exploring the Iris Flower dataset and building a Machine Learning model to classify flowers into three species: Setosa, Versicolor, and Virginica.
 
-### Machine Learning Classification Project
+## Objective
+- Explore and understand the Iris dataset.
+- Perform data analysis and visualization.
+- Train a Machine Learning classification model.
+- Evaluate the model's performance.
 
-**Python | Scikit-learn | Pandas | Machine Learning**
-
-</div>
-Iris Flower Classification using Machine Learning
-
-Project Overview
-
-This project uses Machine Learning classification algorithms to classify Iris flowers into different species based on their measurements.
-
-Dataset
-
-The project uses the built-in Iris dataset provided by Scikit-learn.
-
-The dataset contains four features:
-
+## Dataset
+The Iris dataset contains 150 flower samples with four measurement features:
 - Sepal Length
 - Sepal Width
 - Petal Length
 - Petal Width
 
-Technologies Used
+It includes three flower species:
+- Setosa
+- Versicolor
+- Virginica
 
+## Technologies Used
 - Python
 - Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 - Scikit-learn
+- Google Colab
 
-Machine Learning Algorithms
+## Project Workflow
+1. Import required libraries.
+2. Load the Iris dataset.
+3. Explore and understand the data.
+4. Perform data visualization.
+5. Split the dataset into training and testing sets.
+6. Train a K-Nearest Neighbors (KNN) classifier.
+7. Evaluate the model using accuracy, confusion matrix, and classification report.
+8. Predict the species of a new flower.
 
-1. K-Nearest Neighbors (KNN)
-2. Decision Tree Classifier (initial setup)
+## Machine Learning Model
+**Algorithm:** K-Nearest Neighbors (KNN)
 
-Project Workflow
+**Number of Neighbors:** 5
 
-1. Load the Iris dataset.
-2. Separate features and target labels.
-3. Split the dataset into training and testing data (80:20).
-4. Train a KNN classification model.
-5. Predict flower classes.
-6. Evaluate predictions using accuracy score and classification report.
+**Test Size:** 20%
 
-Evaluation
+## Sample Prediction
+The model predicts the species of a new flower using its sepal and petal measurements.
 
-The current implementation evaluates the KNN model using:
-
+## Results
+The model was evaluated using:
 - Accuracy Score
+- Confusion Matrix
 - Classification Report
 
-Decision Tree evaluation is planned as a future improvement.
+## Conclusion
+This project helped me understand the complete workflow of a basic Machine Learning classification problem, from data exploration and visualization to model training and evaluation.
 
-Project Goal
-
-To understand the fundamentals of Machine Learning classification and compare different classification algorithms.
+## Author
+Data Science Learner | Python & Machine Learning
