@@ -33,3 +33,20 @@
 
 ## Conclusion
 This project demonstrates data exploration, visualization, Machine Learning classification, and model performance comparison using Python.
+## 5-Fold Cross-Validation Results
+
+The three Machine Learning models were evaluated using 5-fold Stratified Cross-Validation.
+
+| Model | Average Accuracy |
+|---|---:|
+| K-Nearest Neighbors (KNN) | 96.67% |
+| Decision Tree | 95.33% |
+| Logistic Regression | 96.67% |
+
+### Analysis
+- KNN and Logistic Regression achieved the highest average accuracy.
+- Decision Tree achieved 95.33% average accuracy.
+- Cross-validation provides a more reliable performance estimate across different data splits.
+
+### Conclusion
+KNN and Logistic Regression performed equally well in this evaluation.
