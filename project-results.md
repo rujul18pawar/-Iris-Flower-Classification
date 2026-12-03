@@ -5,15 +5,18 @@
 2. Decision Tree
 3. Logistic Regression
 
+## Model Accuracy Results
+
+| Machine Learning Model | Accuracy |
+|---|---:|
+| KNN | 100.00% |
+| Decision Tree | 100.00% |
+| Logistic Regression | 100.00% |
+
 ## Evaluation Metrics
 - Accuracy Score
 - Classification Report
 - Confusion Matrix
-
-## Model Comparison
-All three Machine Learning algorithms were trained and evaluated using the Iris dataset.
-
-A bar chart was created to compare their accuracy scores and identify the best-performing model.
 
 ## Data Visualization
 - Species distribution chart
